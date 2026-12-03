@@ -632,6 +632,13 @@ export default function DashboardClient() {
 
       <main className="app-container py-6 sm:py-9">
         <div className={activeTab === 'list' ? '' : 'hidden md:block'}>
+        <Link href="/recacapp" className="mb-5 flex items-center justify-between gap-3 rounded-2xl bg-[#d9fb71] px-4 py-3 text-[#202719] transition hover:bg-[#e9ffa2] sm:px-5">
+          <span className="min-w-0">
+            <span className="block text-base font-black tracking-tight">✳ Mon Récacapp annuel</span>
+            <span className="block text-xs font-semibold">Tes passages, tes records, ton personnage.</span>
+          </span>
+          <span className="shrink-0 text-xl font-black" aria-hidden="true">↗</span>
+        </Link>
         <section className="grid gap-5 lg:grid-cols-[1.3fr_0.7fr] lg:gap-6">
           <div className="paper-card relative overflow-hidden p-5 sm:p-8">
             <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full opacity-15 blur-3xl" style={{ backgroundColor: currentColorHex }} />

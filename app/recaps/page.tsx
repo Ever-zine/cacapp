@@ -402,6 +402,7 @@ export default function RecapsPage() {
       </header>
 
       <main className="app-container py-7 sm:py-10">
+        <Link className="app-button-secondary mb-5 inline-flex rounded-full px-4 py-2 text-sm" href="/recacapp">✳ Voir mon Récacapp annuel</Link>
         {recaps.length === 0 || !selectedRecap ? (
           <div className="paper-card px-6 py-14 text-center">
             <span className="mx-auto flex h-20 w-20 items-center justify-center rounded-[2rem] bg-[var(--brand-soft)] text-4xl">◒</span>
